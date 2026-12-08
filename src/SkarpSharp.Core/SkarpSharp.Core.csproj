@@ -13,7 +13,7 @@
     <PackageReference Include="CliWrap" Version="3.10.5" />
     <!-- The MCP server of `skarp mcp`. The Core package only (no hosting, no
          ModelContextProtocol main package); Apache-2.0 with MIT legacy parts, see THIRD-PARTY-NOTICES.md. -->
-    <PackageReference Include="ModelContextProtocol.Core" Version="2.4.0" />
+    <PackageReference Include="ModelContextProtocol.Core" Version="2.4.1" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="SkarpSharp.Tests" />
