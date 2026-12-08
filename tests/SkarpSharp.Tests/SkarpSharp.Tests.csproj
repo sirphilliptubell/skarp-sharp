@@ -12,7 +12,7 @@
   <ItemGroup>
     <!-- TUnit on Microsoft.Testing.Platform. TUnit brings Microsoft.Testing.Extensions.CodeCoverage
          (the coverage option) and Microsoft.Testing.Extensions.TrxReport (the report-trx option); coverlet.collector does not run on MTP. -->
-    <PackageReference Include="TUnit" Version="1.87.12" />
+    <PackageReference Include="TUnit" Version="1.90.6" />
     <!-- Verify.TUnit is pinned to exactly 32.0.0 (published 2026-08-26), the last version released on or before 2026-09-01.
          Versions released after that date (32.0.1 on 2026-09-12 and every 33.x) carry Verify's paid maintenance fee, so this
          pin is never raised. Verify.TUnit 32.0.0 needs TUnit.Core 1.65.63 or later. -->
