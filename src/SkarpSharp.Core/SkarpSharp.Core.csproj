@@ -8,12 +8,12 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
     <!-- Git process wrapper; Native AOT probe passed 2026-11-11. -->
-    <PackageReference Include="CliWrap" Version="3.10.5" />
+    <PackageReference Include="CliWrap" Version="3.12.0" />
     <!-- The MCP server of `skarp mcp`. The Core package only (no hosting, no
          ModelContextProtocol main package); Apache-2.0 with MIT legacy parts, see THIRD-PARTY-NOTICES.md. -->
-    <PackageReference Include="ModelContextProtocol.Core" Version="2.4.0" />
+    <PackageReference Include="ModelContextProtocol.Core" Version="2.5.0" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="SkarpSharp.Tests" />
